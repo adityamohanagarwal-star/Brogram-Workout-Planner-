@@ -1,16 +1,22 @@
-# React + Vite
+# 💪 Workout Planner
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive **Workout Planner** built with **React.js** and **FantaCSS** that helps users create, manage, and track workout routines through a clean and intuitive interface.
 
-Currently, two official plugins are available:
+### 🚀 Features
+- Full **CRUD** functionality (Create, Read, Update, Delete)
+- Responsive and modern UI with **FantaCSS**
+- Built using **React Hooks** and reusable components
+- Fast, interactive, and user-friendly experience
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### 🛠️ Tech Stack
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- FantaCSS
 
-## React Compiler
+### 🌐 Live Demo
+🔗 *Add your deployed link here*
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 📂 Repository
+🔗 *Add your GitHub repository link here*
