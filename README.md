@@ -16,7 +16,7 @@ A responsive **Workout Planner** built with **React.js** and **FantaCSS** that h
 - FantaCSS
 
 ### 🌐 Live Demo
-🔗 *Add your deployed link here*
+🔗 https://brogramw.netlify.app/
 
 ### 📂 Repository
 🔗 *Add your GitHub repository link here*
