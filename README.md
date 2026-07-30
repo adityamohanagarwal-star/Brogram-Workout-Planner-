@@ -19,4 +19,4 @@ A responsive **Workout Planner** built with **React.js** and **FantaCSS** that h
 🔗 https://brogramw.netlify.app/
 
 ### 📂 Repository
-🔗 *Add your GitHub repository link here*
+🔗 https://github.com/adityamohanagarwal-star/Brogram-Workout-Planner-
